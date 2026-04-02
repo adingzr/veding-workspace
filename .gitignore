@@ -1,0 +1,11 @@
+.openclaw/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.log
+video_request.txt
+media/
+*.tmp
+*.temp
