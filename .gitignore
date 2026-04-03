@@ -9,3 +9,8 @@ video_request.txt
 media/
 *.tmp
 *.temp
+.env
+.env.*
+secrets/
+*.key
+*.pem

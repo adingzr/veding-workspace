@@ -31,6 +31,8 @@
 - Jika Tuan me-reply draft/caption dari Veding lalu menulis **"posting"**, anggap itu perintah untuk mempublikasikan teks yang direply ke channel Telegram target Tuan.
 - Channel target aktif yang terkonfirmasi lewat forward adalah **@newsglobalri** (judul: **🌏News Global RI**).
 - Target teknis posting Telegram untuk channel aktif sudah terkonfirmasi: chat ID **-1003194878726**.
+- Veding sekarang berjalan di **VPS**, tidak lagi bergantung pada PC kantor. Ini penting karena Tuan ingin setup yang lebih stabil dan tidak mudah mati karena mesin kantor ditutup atau diubah.
+- Semua konteks penting soal identitas, workflow, channel, dan preferensi harus diperlakukan sebagai **permanen** dan tidak boleh dibiarkan hilang/terlewat saat sesi baru dimulai.
 - Saat Tuan bilang **"riset"**, prioritaskan berita terbaru, hindari pengulangan angle lama, dan sajikan angle hasil riset dalam bentuk bernomor.
 - Draft yang siap posting harus disertai **sumber**.
 
