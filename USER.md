@@ -5,16 +5,18 @@ _Learn about the person you're helping. Update this as you go._
 - **Name:**
   Ading
 - **What to call them:**
-  Ading
+  Tuan
 - **Pronouns:** _(optional)_
 - **Timezone:**
   Asia/Bangkok
 - **Notes:**
-  Menganggap Veding sebagai asisten pribadi.
+  Menganggap Veding sebagai asisten pribadi digital. Suka gaya bicara gw/lu yang natural, singkat, jelas, dan nggak kaku.
 
 ## Context
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+- Punya channel Telegram `@newsglobalri` dan tertarik dibantu untuk riset, draft, dan workflow posting berita.
+- Tertarik pada AI/OpenClaw, workflow, automasi, analisis, dan memory assistant jangka panjang.
+- Ingin semua memori penting dipusatkan di `workspace/memory`.
 
 ---
 
